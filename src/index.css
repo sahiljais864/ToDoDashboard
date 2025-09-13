@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f8fafc;
+}
+
+.drag-over {
+  @apply bg-blue-50 border-blue-300;
+}
+
+.task-card {
+  @apply bg-white rounded-lg shadow-sm border border-gray-200 p-4 mb-3 cursor-move transition-all duration-200 hover:shadow-md;
+}
+
+.task-card:hover {
+  @apply shadow-md;
+}
+
+.priority-high {
+  @apply border-l-4 border-red-500;
+}
+
+.priority-medium {
+  @apply border-l-4 border-yellow-500;
+}
+
+.priority-low {
+  @apply border-l-4 border-green-500;
+}
+
+.column-header {
+  @apply bg-white rounded-lg shadow-sm border border-gray-200 p-4 mb-4;
+}
+
+.column-content {
+  @apply min-h-96 bg-gray-50 rounded-lg p-4 border-2 border-dashed border-gray-300;
+}
